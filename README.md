@@ -80,11 +80,11 @@
 
 <!--START_SECTION:activity-->
 
-1. 🎉 Merged PR [#1](https://github.com/NaoyaMiyagawa/NaoyaMiyagawa/pull/1) in [NaoyaMiyagawa/NaoyaMiyagawa](https://github.com/NaoyaMiyagawa/NaoyaMiyagawa)
-2. 💪 Opened PR [#1](https://github.com/NaoyaMiyagawa/NaoyaMiyagawa/pull/1) in [NaoyaMiyagawa/NaoyaMiyagawa](https://github.com/NaoyaMiyagawa/NaoyaMiyagawa)
-3. 🎉 Merged PR [#62326](https://github.com/laravel/framework/pull/62326) in [laravel/framework](https://github.com/laravel/framework)
-4. 💪 Opened PR [#62326](https://github.com/laravel/framework/pull/62326) in [laravel/framework](https://github.com/laravel/framework)
-5. 🗣 Commented on [#6](https://github.com/PHPantom-dev/phpantom_vsix/pull/6#issuecomment-6594009824) in [PHPantom-dev/phpantom_vsix](https://github.com/PHPantom-dev/phpantom_vsix)
+1. ❌ Closed PR [#7](https://github.com/NaoyaMiyagawa/laravel-typegen-sample/pull/7) in [NaoyaMiyagawa/laravel-typegen-sample](https://github.com/NaoyaMiyagawa/laravel-typegen-sample)
+2. ℹ️ Reopened PR [#7](https://github.com/NaoyaMiyagawa/laravel-typegen-sample/pull/7) in [NaoyaMiyagawa/laravel-typegen-sample](https://github.com/NaoyaMiyagawa/laravel-typegen-sample)
+3. ❌ Closed PR [#7](https://github.com/NaoyaMiyagawa/laravel-typegen-sample/pull/7) in [NaoyaMiyagawa/laravel-typegen-sample](https://github.com/NaoyaMiyagawa/laravel-typegen-sample)
+4. ❌ Closed PR [#8](https://github.com/NaoyaMiyagawa/laravel-typegen-sample/pull/8) in [NaoyaMiyagawa/laravel-typegen-sample](https://github.com/NaoyaMiyagawa/laravel-typegen-sample)
+5. 🎉 Merged PR [#1](https://github.com/NaoyaMiyagawa/NaoyaMiyagawa/pull/1) in [NaoyaMiyagawa/NaoyaMiyagawa](https://github.com/NaoyaMiyagawa/NaoyaMiyagawa)
 <!--END_SECTION:activity-->
 
 #### 🌿 Certificates 🌿
